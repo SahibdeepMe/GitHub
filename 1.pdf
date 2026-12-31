@@ -1,0 +1,125 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [4 0 R 6 0 R 8 0 R 10 0 R] /Count 4 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 5 0 R >>
+endobj
+5 0 obj
+<< /Length 215 >>
+stream
+BT
+/F1 26 Tf
+60 720 Td
+(E-BOOK) Tj
+/F1 15 Tf
+0 -45 Td
+(Test Sample Edition) Tj
+0 -28 Td
+(Volume 1 \(1.pdf\)) Tj
+0 -28 Td
+() Tj
+0 -28 Td
+(Swipe or drag the corner) Tj
+0 -28 Td
+(to flip through pages.) Tj
+0 -28 Td
+ET
+endstream
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 7 0 R >>
+endobj
+7 0 obj
+<< /Length 297 >>
+stream
+BT
+/F1 26 Tf
+60 720 Td
+(Chapter 1: Archival Reader) Tj
+/F1 15 Tf
+0 -45 Td
+() Tj
+0 -28 Td
+(This is page 2 of the sample book.) Tj
+0 -28 Td
+(Your E-Book Android app loads this) Tj
+0 -28 Td
+(PDF directly from GitHub and renders) Tj
+0 -28 Td
+(it with the interactive page-curl engine.) Tj
+0 -28 Td
+ET
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 9 0 R >>
+endobj
+9 0 obj
+<< /Length 306 >>
+stream
+BT
+/F1 26 Tf
+60 720 Td
+(Chapter 2: Adding More Books) Tj
+/F1 15 Tf
+0 -45 Td
+() Tj
+0 -28 Td
+(1. Upload 2.pdf to your GitHub repo.) Tj
+0 -28 Td
+(2. Upload thumbnails/2.png \(optional\).) Tj
+0 -28 Td
+(3. Insert a row into Turso database) Tj
+0 -28 Td
+(   with name, pdf_url, and thumbnail_url.) Tj
+0 -28 Td
+ET
+endstream
+endobj
+10 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 11 0 R >>
+endobj
+11 0 obj
+<< /Length 166 >>
+stream
+BT
+/F1 26 Tf
+60 720 Td
+(End of Sample Volume) Tj
+/F1 15 Tf
+0 -45 Td
+() Tj
+0 -28 Td
+(Ready for your library.) Tj
+0 -28 Td
+(Thank you for using E-Book.) Tj
+0 -28 Td
+ET
+endstream
+endobj
+xref
+0 12
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000134 00000 n 
+0000000204 00000 n 
+0000000330 00000 n 
+0000000595 00000 n 
+0000000721 00000 n 
+0000001068 00000 n 
+0000001194 00000 n 
+0000001550 00000 n 
+0000001678 00000 n 
+trailer
+<< /Size 12 /Root 1 0 R >>
+startxref
+1895
+%%EOF
