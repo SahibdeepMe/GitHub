@@ -1,6 +1,6 @@
 {
-    "apkUrl":  "https://raw.githubusercontent.com/SahibdeepMe/GitHub/main/app/E-Book-v1.6.apk",
-    "versionCode":  6,
-    "versionName":  "1.6",
-    "releaseNotes":  "Instant loading screen with zero cover flash, silent background retry, blurred book cover background, and larger 1.png + flipping-book animation on 404."
+    "apkUrl":  "https://raw.githubusercontent.com/SahibdeepMe/GitHub/main/app/E-Book-v1.7.apk",
+    "versionCode":  7,
+    "versionName":  "1.7",
+    "releaseNotes":  "Fixed 404 card vertical fit \u0026 aspect ratio on landscape tablets so the full image, animation, and Retry button are always visible."
 }
