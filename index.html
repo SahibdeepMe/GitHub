@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>E-Book — Interactive Flipbook &amp; Multi-Format Reader</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    body {
+      background: radial-gradient(circle at 20% 0%, #1e1b4b 0%, #090d1f 55%, #1c1008 100%);
+      color: #f8fafc;
+      font-family: 'Inter', sans-serif;
+    }
+    .font-serif-display { font-family: 'Playfair Display', Georgia, serif; }
+    .glow-border {
+      background: linear-gradient(135deg, #f59e0b, #06b6d4, #6366f1, #f59e0b);
+      background-size: 250% 250%;
+      animation: glowMove 6s ease infinite;
+    }
+    @keyframes glowMove {
+      0%, 100% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+    }
+    .float-card { animation: floatY 5s ease-in-out infinite; }
+    @keyframes floatY {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-10px); }
+    }
+  </style>
+</head>
+<body class="antialiased">
+
+  <!-- Navbar -->
+  <header class="sticky top-0 z-40 backdrop-blur-xl bg-slate-950/75 border-b border-white/10">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
+      <div class="flex items-center gap-2.5">
+        <span class="w-9 h-9 rounded-xl bg-amber-500/20 border border-amber-400/40 flex items-center justify-center font-serif-display font-bold text-amber-300">E</span>
+        <span class="font-serif-display font-bold text-lg">E-Book</span>
+      </div>
+      <div class="flex items-center gap-3 text-xs sm:text-sm">
+        <a href="#features" class="text-slate-300 hover:text-white">Features</a>
+        <a href="#pc" class="text-cyan-300 hover:text-cyan-200">PC Coming Soon</a>
+        <a id="nav-dl-btn" href="https://github.com/SahibdeepMe/GitHub/releases/latest" target="_blank"
+           class="px-4 py-2 rounded-xl bg-amber-500 hover:bg-amber-400 text-slate-950 font-bold transition">Download APK</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="max-w-6xl mx-auto px-4 sm:px-6 py-16 sm:py-24 grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+    <div class="lg:col-span-7 space-y-6 text-center lg:text-left">
+      <span class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-amber-500/15 border border-amber-400/30 text-amber-300 text-xs font-semibold">
+        ★ Interactive Archival Flipbook Reader
+      </span>
+      <h1 class="font-serif-display text-4xl sm:text-6xl font-extrabold leading-tight">
+        Read Every Book Like <span class="text-amber-400">Real Paper</span>
+      </h1>
+      <p class="text-slate-300 text-base sm:text-lg max-w-2xl mx-auto lg:mx-0 leading-relaxed">
+        Experience realistic 2D page-curl physics, multi-format viewing (<strong>PDF, EPUB, PPTX, DOCX, XLSX</strong>), pinch-to-zoom, Page Lock, and automatic in-app updates.
+      </p>
+
+      <div class="flex flex-wrap justify-center lg:justify-start gap-3.5 pt-2">
+        <a id="hero-dl-btn" href="https://github.com/SahibdeepMe/GitHub/releases/latest" target="_blank"
+           class="px-6 py-3.5 rounded-2xl bg-gradient-to-r from-amber-500 to-orange-600 hover:brightness-110 text-slate-950 font-bold text-sm shadow-xl transition">
+          Download Android APK (<span id="live-ver">v1.7</span>)
+        </a>
+        <a href="#pc" class="px-6 py-3.5 rounded-2xl bg-white/10 hover:bg-white/15 border border-white/15 text-white font-semibold text-sm transition">
+          PC Version (Coming Soon)
+        </a>
+      </div>
+      <p id="live-notes" class="text-xs text-slate-400"></p>
+    </div>
+
+    <div class="lg:col-span-5 flex justify-center">
+      <div class="glow-border p-[2.5px] rounded-3xl shadow-2xl float-card max-w-xs w-full">
+        <div class="bg-slate-950 rounded-[1.4rem] p-4 space-y-3 text-center">
+          <img src="assets/author_cover.jpg" alt="E-Book Author Cover" class="w-full aspect-[2/3] object-cover rounded-2xl" />
+          <div class="font-serif-display font-bold text-base text-amber-300">About The Author • Sahibdeep Singh</div>
+          <p class="text-xs text-slate-400">Pinned inside the E-Book app • @techspines</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Banner -->
+  <section class="max-w-6xl mx-auto px-4 sm:px-6 pb-16">
+    <img src="assets/promo-banner.png" alt="E-Book Promotional Banner" class="w-full rounded-3xl border border-white/15 shadow-2xl" />
+  </section>
+
+  <!-- Features -->
+  <section id="features" class="max-w-6xl mx-auto px-4 sm:px-6 py-12 space-y-8">
+    <div class="text-center">
+      <h2 class="font-serif-display text-3xl sm:text-4xl font-bold">Built for Readers &amp; Creators</h2>
+      <p class="text-slate-400 text-sm mt-2">Everything you need in one fast Android app.</p>
+    </div>
+
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+      <div class="p-6 rounded-3xl bg-white/5 border border-white/10 space-y-2">
+        <h3 class="font-serif-display font-bold text-lg text-amber-300">2D Page-Curl Physics</h3>
+        <p class="text-sm text-slate-300">Drag corners naturally with sepia paper textures, bookmarks, and saved reading progress.</p>
+      </div>
+      <div class="p-6 rounded-3xl bg-white/5 border border-white/10 space-y-2">
+        <h3 class="font-serif-display font-bold text-lg text-cyan-300">Multi-Format Viewer</h3>
+        <p class="text-sm text-slate-300">View PDF, EPUB, PPTX slides, DOCX, XLSX spreadsheets, CSV, and TXT files offline.</p>
+      </div>
+      <div class="p-6 rounded-3xl bg-white/5 border border-white/10 space-y-2">
+        <h3 class="font-serif-display font-bold text-lg text-indigo-300">Animations &amp; Page Lock</h3>
+        <p class="text-sm text-slate-300">Switch between Book Flip (3D), Slide, and Fade animations, plus 2-finger pinch-to-zoom &amp; Page Lock.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Coming Soon for PC -->
+  <section id="pc" class="max-w-5xl mx-auto px-4 sm:px-6 py-16">
+    <div class="glow-border p-[1.5px] rounded-3xl">
+      <div class="bg-slate-950/95 rounded-[1.4rem] p-8 sm:p-10 text-center space-y-4">
+        <span class="px-3 py-1 rounded-full bg-cyan-500/15 border border-cyan-400/30 text-cyan-300 text-xs font-bold uppercase tracking-wider">Coming Soon</span>
+        <h2 class="font-serif-display text-3xl font-bold">E-Book for PC (Windows &amp; Desktop)</h2>
+        <p class="text-slate-300 text-sm sm:text-base max-w-xl mx-auto">
+          We are bringing the E-Book Archival Flipbook Reader to PC with full library sync, keyboard shortcuts, and widescreen 2-page spread mode.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="border-t border-white/10 py-8 px-4 text-center text-xs text-slate-400 space-y-1">
+    <p>Developed by <strong class="text-amber-300">@techspines</strong> • Sahibdeep Singh</p>
+    <p>Follow &amp; report bugs on Instagram: <a href="https://www.instagram.com/sahibdeep_yt/" target="_blank" class="text-pink-400 underline">@sahibdeep_yt</a></p>
+  </footer>
+
+  <script>
+    fetch('https://api.github.com/repos/SahibdeepMe/GitHub/contents/app/update.json', {
+      headers: { 'Accept': 'application/vnd.github.raw+json' }
+    })
+    .then(r => r.ok ? r.json() : null)
+    .then(data => {
+      if (!data) return;
+      document.getElementById('live-ver').textContent = 'v' + data.versionName;
+      if (data.apkUrl) {
+        document.getElementById('hero-dl-btn').href = data.apkUrl;
+        document.getElementById('nav-dl-btn').href = data.apkUrl;
+      }
+      if (data.releaseNotes) {
+        document.getElementById('live-notes').textContent = 'Latest: ' + data.releaseNotes;
+      }
+    }).catch(() => {});
+  </script>
+</body>
+</html>
