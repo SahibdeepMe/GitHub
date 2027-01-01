@@ -8,6 +8,7 @@
 
 [![Latest Release](https://img.shields.io/badge/Android-v1.7%20Latest-9a3412?style=for-the-badge&logo=android&logoColor=white)](https://github.com/SahibdeepMe/GitHub/releases/latest)
 [![PC Version](https://img.shields.io/badge/PC%20Desktop-Coming%20Soon-0284c7?style=for-the-badge&logo=windows&logoColor=white)](#-coming-soon-for-pc)
+[![Free Library](https://img.shields.io/badge/All%20Books-100%25%20Free-10b981?style=for-the-badge)](#-free-library--book-requests)
 [![Developer](https://img.shields.io/badge/Developed%20by-%40techspines-f59e0b?style=for-the-badge)](https://www.instagram.com/sahibdeep_yt/)
 
 </div>
@@ -24,6 +25,40 @@
 | 🔄 **In-App Auto-Updater** | Automatically checks `app/update.json` on startup and installs new APK updates directly inside the app. |
 | 🌟 **Pinned Author Portfolio** | Glowing pinned **About The Author** book card with an interactive in-app showcase. |
 | ☁️ **GitHub + Turso Cloud Library** | Books, covers, and thumbnails sync live from Turso & GitHub. |
+
+---
+
+## 📚 Free Library & Book Requests
+
+We are **continuously adding more books** to the E-Book library—and **every single book is 100% free**!  
+Want a specific book, study guide, novel, or document added? **Request any book for free**:
+
+- 📩 **DM on Instagram**: [@sahibdeep_yt](https://www.instagram.com/sahibdeep_yt/)
+- 🐛 **Open a Request**: [GitHub Issues](https://github.com/SahibdeepMe/GitHub/issues/new?title=Book+Request:+&body=Book+Name:%0AAuthor/Format:)
+- ✉️ **Email**: `sahibdeep.approach@gmail.com`
+
+---
+
+## 🖼️ Library Covers Preview
+
+<div align="center">
+  <table>
+    <tr>
+      <td align="center" width="33%">
+        <img src="assets/author_cover.jpg" alt="About The Author" width="210" />
+        <br /><strong>About The Author</strong><br /><sub>Pinned Interactive Portfolio</sub>
+      </td>
+      <td align="center" width="33%">
+        <img src="thumbnails/1.png" alt="Volume 01 — E-Book Test Edition" width="210" />
+        <br /><strong>Volume 01</strong><br /><sub>Interactive Flipbook Edition</sub>
+      </td>
+      <td align="center" width="33%">
+        <img src="assets/request-book-cover.png" alt="More Books Coming Soon" width="210" />
+        <br /><strong>More Books Coming Soon</strong><br /><sub>Request Any Book Free</sub>
+      </td>
+    </tr>
+  </table>
+</div>
 
 ---
 
@@ -44,8 +79,6 @@
 ## 👨‍💻 About the Author
 
 <div align="center">
-  <img src="assets/author_cover.jpg" alt="Sahibdeep Singh — About the Author" width="220" />
-  <br /><br />
-  <strong>Sahibdeep Singh</strong> — Encoder • Web & Android Builder • Content Creator<br />
-  Developed by <strong>@techspines</strong> • Follow &amp; report bugs on Instagram: <a href="https://www.instagram.com/sahibdeep_yt/"><strong>@sahibdeep_yt</strong></a>
+  <strong>Sahibdeep Singh</strong> — Encoder • Web &amp; Android Builder • Content Creator<br />
+  Developed by <strong>@techspines</strong> • Follow &amp; request books on Instagram: <a href="https://www.instagram.com/sahibdeep_yt/"><strong>@sahibdeep_yt</strong></a>
 </div>
