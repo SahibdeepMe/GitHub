@@ -45,12 +45,12 @@ Want a specific book, study guide, novel, or document added? **Request any book 
   <table>
     <tr>
       <td align="center" width="33%">
-        <img src="assets/author_cover.jpg" alt="About The Author" width="210" />
-        <br /><strong>About The Author</strong><br /><sub>Pinned Interactive Portfolio</sub>
+        <img src="https://m.media-amazon.com/images/I/51sSdh4NoTL._SY445_SX342_QL70_ML2_.jpg" alt="Master the Art of Body Language" width="210" />
+        <br /><strong>Master the Art of Body Language</strong><br /><sub>Free</sub>
       </td>
       <td align="center" width="33%">
-        <img src="thttps://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRJjoqDJs69pmUX22tO7bDiY8B4VrlTTe1G4hCveA4VuAfTEmywdi38L4g&s=10" alt="Volume 01 — E-Book Test Edition" width="210" />
-        <br /><strong>Volume 01</strong><br /><sub>Interactive Flipbook Edition</sub>
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRJjoqDJs69pmUX22tO7bDiY8B4VrlTTe1G4hCveA4VuAfTEmywdi38L4g&s=10" alt="Volume 01 — E-Book Test Edition" width="210" />
+        <br /><strong>Message From The Middle Of Nowhere</strong><br /><sub>Free</sub>
       </td>
       <td align="center" width="33%">
         <img src="assets/request-book-cover.png" alt="More Books Coming Soon" width="210" />
