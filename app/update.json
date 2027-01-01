@@ -1,6 +1,6 @@
 {
-  "versionCode": 4,
-  "versionName": "1.4",
-  "apkUrl": "https://raw.githubusercontent.com/SahibdeepMe/GitHub/main/app/E-Book-v1.4.apk",
-  "releaseNotes": "E-Book v1.3 — What's New:\n• Pinned About The Author book card with glowing border & full in-app interactive portfolio\n• Multi-format viewer: read EPUB, PPTX slides, DOCX, XLSX, CSV, TXT, and MD files\n• Reader Settings: choose Book Flip (3D), Slide, Fade, or Instant page-turn animations\n• Two-finger pinch-to-zoom, panning, and Page Lock to prevent accidental page turns\n• Thumbnail-based Fetching screen with automatic retry and blurred 404 error state\n• In-app auto-updater & Settings \"Check for Updates\"\n• Improved tablet WebView memory stability & sharper copyright stamp"
+    "apkUrl":  "https://raw.githubusercontent.com/SahibdeepMe/GitHub/main/app/E-Book-v1.5.apk",
+    "versionCode":  5,
+    "versionName":  "1.5",
+    "releaseNotes":  "Restored flipping-book animation while loading pages; shows blurred book cover thumbnail only on 404 failure."
 }
